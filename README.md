@@ -29,7 +29,7 @@ The hosted version runs **up to 1,000 domains per run** with no install,
 paste-a-list input, and dataset export (JSON/CSV) for spreadsheets and
 automation:
 
-**[Bulk Domain Fix Checker on Apify](https://apify.com/the_420_professor/bulk-domain-fix-checker) — US$5.00 per 1,000 domains**
+**[Bulk Domain Fix Checker on Apify](https://apify.com/the_420_professor/bulk-domain-fix-checker) — US$3.00 per 1,000 domains**
 
 Same checks, same fixes. You are paying for scale and hosting, not for a
 different answer.
